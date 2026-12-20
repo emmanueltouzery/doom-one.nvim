@@ -1023,5 +1023,6 @@ doom_one.load_colorscheme = function()
         vim.g.terminal_color_foreground = fg_alt
     end
 end
+vim.api.nvim_set_hl(0, "NormalFloat", { link = "Normal" })
 
 return doom_one
